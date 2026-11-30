@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**ShaRudra/ShaRudra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rudra Sharma 👋
 
-Here are some ideas to get you started:
+🎓 First-year B.Tech student in Computer Science & Engineering (AI & ML) at KR Mangalam University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning Python, Web Development and Computer Science fundamentals.
+- 💻 Exploring Git, GitHub, Linux commands and Bash scripting.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🎯 Focused on building practical projects and improving my programming skills.
+
+### 🛠️ Technologies & Tools
+- **Languages:** Python, HTML, CSS, JavaScript, Bash
+- **Tools:** Git, GitHub, PyCharm, Git Bash
+- **Other:** REST APIs, JSON, Linux command-line basics
+
+### 📌 Current Project
+- **DeveloperPortfolio:** An academic project documenting my developer environment, shell scripting, API interactions and portfolio.
+
+### 📫 Connect With Me
+- **Email:** sharmarudra.rs.2008@gmail.com
+- **GitHub:** [@ShaRudra](https://github.com/ShaRudra)
+
+---
+*Always learning, building and improving.*
